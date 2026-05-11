@@ -1,0 +1,157 @@
+.sw{
+    width:25%;
+}
+.fw{
+  width : 35%;
+}
+.mw{
+  width : 35%;
+}
+.ew{
+  width:5%;
+}
+.logo{
+  height: 100px;
+  margin-left: 20%;
+  width : 50%;
+}
+.sbitems{
+  margin-left: 5%;
+}
+.ha{
+   padding: 12px 0;
+   font-size: large;
+   font-weight: 500;
+}
+.sbot{
+  padding: 12px 0;
+   font-size: large;
+   font-weight: 500;
+}
+.rounded-circle{
+  width:50px;
+  height:50px;
+}
+.un{
+  padding: 10px;
+}
+.pimg{
+  padding: 5px;
+}
+.score{
+  padding: 5px;
+}
+.p{
+  padding:10px;
+}
+.story-ring{
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  padding: 4px; 
+  background: linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.profile-pic{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+.story-ring2{
+    width: 50x;
+    height: 50px;
+    padding: 2px;
+    border-radius: 50%;
+    background: linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-pic2{
+    width: 92%;
+    height: 92%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+}
+.sto{
+  height: 20%;
+}
+.feed{
+  height: 100vh;
+}
+.stories-container {
+display: flex;
+  width: 100%;
+  overflow-x: scroll;
+  -webkit-overflow-scrolling: touch;
+}
+
+.stories-container::-webkit-scrollbar {
+  display: none;
+}
+.members-outer-shell {
+    width: 100%;
+    min-width: 300px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+.sidebar-header-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #8e8e8e;
+    white-space: nowrap;
+}
+
+.sidebar-see-all-btn {
+    font-size: 14px;
+    font-weight: 700;
+    color: #262626;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.sidebar-profile-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.sidebar-profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sidebar-username-text {
+    font-size: 18px;
+    font-weight: 800;
+    color: #262626;
+    white-space: nowrap;
+}
+
+.sidebar-suggested-label {
+    font-size: 14px;
+    color: #8e8e8e;
+    white-space: nowrap;
+}
+
+.sidebar-follow-link {
+    color: #0095f6;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    margin-left: auto;
+}

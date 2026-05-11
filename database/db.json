@@ -1,0 +1,87 @@
+{
+    "stories": [
+    {
+      "id": 1,
+      "username": "jai",
+      "profilePic": "https://picsum.photos/200?random=1"
+    },
+    {
+      "id": 2,
+      "username": "krishna",
+      "profilePic": "https://picsum.photos/200?random=2"
+    },
+    {
+      "id": 3,
+      "username": "arun",
+      "profilePic": "https://picsum.photos/200?random=3"
+    },
+    {
+      "id": 4,
+      "username": "meena",
+      "profilePic": "https://picsum.photos/200?random=4"
+    },
+    {
+      "id": 5,
+      "username": "vijay",
+      "profilePic": "https://picsum.photos/200?random=5"
+    },
+    {
+      "id": 6,
+      "username": "priya",
+      "profilePic": "https://picsum.photos/200?random=6"
+    }
+  ],
+
+    "posts" : [
+  {
+    "id": 1,
+    "username": "virat_kohli",
+    "profilePic": "https://i.pravatar.cc/150?img=1",
+    "postImage": "https://picsum.photos/500/500?random=1",
+    "caption": "Hard work always pays off 💪🔥",
+    "likes": 245678,
+    "comments": 3421,
+    "time": "2h ago"
+  },
+  {
+    "id": 2,
+    "username": "priya_sharma",
+    "profilePic": "https://i.pravatar.cc/150?img=5",
+    "postImage": "https://picsum.photos/500/500?random=2",
+    "caption": "Sunsets and peace 🌅",
+    "likes": 12453,
+    "comments": 432,
+    "time": "5h ago"
+  },
+  {
+    "id": 3,
+    "username": "john_doe",
+    "profilePic": "https://i.pravatar.cc/150?img=8",
+    "postImage": "https://picsum.photos/500/500?random=3",
+    "caption": "Weekend vibes 😎",
+    "likes": 8754,
+    "comments": 120,
+    "time": "8h ago"
+  },
+  {
+    "id": 4,
+    "username": "travel_with_me",
+    "profilePic": "https://i.pravatar.cc/150?img=12",
+    "postImage": "https://picsum.photos/500/500?random=4",
+    "caption": "Lost in nature 🌲✨",
+    "likes": 56432,
+    "comments": 987,
+    "time": "1d ago"
+  },
+  {
+    "id": 5,
+    "username": "foodie_world",
+    "profilePic": "https://i.pravatar.cc/150?img=15",
+    "postImage": "https://picsum.photos/500/500?random=5",
+    "caption": "Life is better with pizza 🍕❤️",
+    "likes": 22456,
+    "comments": 654,
+    "time": "2d ago"
+  }
+]
+}
